@@ -1,6 +1,6 @@
 {
   "name": "@askkim/cages",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Route-less Facility Pen Board, cage occupant chips, new-cage form, and animal editor cage field plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,11 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./facilityBoard": {
+      "types": "./src/facilityBoard.ts",
+      "import": "./src/facilityBoard.ts"
+    }
   },
   "files": [
     "dist",
@@ -47,7 +51,7 @@
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0",
     "lucide-react": ">=0.400.0",
-    "@askkim/pedigree-host": ">=0.1.0-alpha.1",
+    "@askkim/pedigree-host": ">=0.1.0-alpha.4",
     "@askkim/offline-pwa-engine": ">=0.1.0-alpha.4"
   },
   "devDependencies": {

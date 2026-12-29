@@ -2,7 +2,7 @@
 
 Route-less Facility Pen Board, cage occupant chips, new-cage form, and animal editor cage field plugin for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.3` (Alpha V1)
+- **Version:** `0.1.0-alpha.4` (Alpha V1)
 - **Module ID:** `cages`
 - **Kind:** `panel`
 - **Default status:** `hidden`
