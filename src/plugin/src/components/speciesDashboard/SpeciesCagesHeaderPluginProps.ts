@@ -8,7 +8,7 @@
  */
 
 import type { ReactNode } from 'react';
-import type { SpeciesProfile } from '../../domain/models';
+import type { SpeciesProfile } from '@askkim/pedigree-host/domain/models';
 
 export interface SpeciesCagesHeaderProps {
   speciesProfile: SpeciesProfile;

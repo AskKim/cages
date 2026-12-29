@@ -12,8 +12,8 @@
 
 import { Check } from 'lucide-react';
 import type { Dispatch, SetStateAction } from 'react';
-import { HOUSING_UNIT_TYPES, HousingUnitType } from '../../domain/models';
-import type { CageLocation, FeedBatch } from '../../domain/models';
+import { HOUSING_UNIT_TYPES, HousingUnitType } from '@askkim/pedigree-host/domain/models';
+import type { CageLocation, FeedBatch } from '@askkim/pedigree-host/domain/models';
 import type { useAsyncKeyedLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
 
 export interface CageEditDraft {

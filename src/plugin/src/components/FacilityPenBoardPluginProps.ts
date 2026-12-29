@@ -14,7 +14,7 @@ import type {
   FeedBatch,
   SpeciesProfile,
   WorkspaceTask,
-} from '../domain/models';
+} from '@askkim/pedigree-host/domain/models';
 
 export interface FacilityPenBoardProps {
   speciesProfile: SpeciesProfile;

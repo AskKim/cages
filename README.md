@@ -2,7 +2,7 @@
 
 Route-less Facility Pen Board, cage occupant chips, new-cage form, and animal editor cage field plugin for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.1` (Alpha V1)
+- **Version:** `0.1.0-alpha.3` (Alpha V1)
 - **Module ID:** `cages`
 - **Kind:** `panel`
 - **Default status:** `hidden`
@@ -22,13 +22,6 @@ Extracted verbatim under `src/plugin/` (16 file(s)). The compiled package entryp
 
 ## Host-Supplied Dependencies (Not Yet Extracted)
 
-These imports are resolved by the host app (`AskKim/A3-5` / `AskKim/Pedigree`) during app bundling:
-
-- `@domain/alerts`
-- `@domain/models`
-- `@utils/useAccessibleDialog`
-- `@utils/useAsyncSubmitLock`
-- `DialogShell`
 - `HubCardHeader`
 - `animalEditor/animalEditorClasses`
 

@@ -7,7 +7,7 @@
  * types cross the boundary, so no host module is loaded at runtime.
  */
 
-import type { Animal } from '../../domain/models';
+import type { Animal } from '@askkim/pedigree-host/domain/models';
 
 export interface CageOccupantChipsProps {
   occupants: Animal[];

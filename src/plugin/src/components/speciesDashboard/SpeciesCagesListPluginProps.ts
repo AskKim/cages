@@ -7,11 +7,11 @@
  * types cross the boundary, so no host module is loaded at runtime.
  */
 
-import type { Animal, CageLocation } from '../../domain/models';
+import type { Animal, CageLocation } from '@askkim/pedigree-host/domain/models';
 import type {
   CageAssignmentCapacityWarning,
   SpeciesCagesOccupancySummary,
-} from '../../domain/alerts';
+} from '@askkim/pedigree-host/domain/alerts';
 
 interface KeyedLock {
   isKeyLocked: (key: string) => boolean;

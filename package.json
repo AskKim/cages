@@ -1,6 +1,6 @@
 {
   "name": "@askkim/cages",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Route-less Facility Pen Board, cage occupant chips, new-cage form, and animal editor cage field plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",

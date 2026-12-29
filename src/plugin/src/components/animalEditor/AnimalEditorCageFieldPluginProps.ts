@@ -12,8 +12,8 @@ import type {
   CageAssignmentCapacityWarning,
   CageOccupancyEvaluation,
   SpeciesCagesOccupancySummary,
-} from '../../domain/alerts';
-import type { CageLocation } from '../../domain/models';
+} from '@askkim/pedigree-host/domain/alerts';
+import type { CageLocation } from '@askkim/pedigree-host/domain/models';
 
 export interface AnimalEditorCageFieldProps {
   baseId: string;

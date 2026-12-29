@@ -8,7 +8,7 @@
  */
 
 import type { FormEvent } from 'react';
-import type { HousingUnitType } from '../../domain/models';
+import type { HousingUnitType } from '@askkim/pedigree-host/domain/models';
 
 export interface CagesNewCageFormProps {
   cageLabel: string;

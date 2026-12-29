@@ -13,7 +13,7 @@
 import type { ReactNode } from 'react';
 import { LayoutGrid, List, Maximize2, Plus, QrCode } from 'lucide-react';
 import { HubCardHeader } from '../HubCardHeader';
-import type { SpeciesProfile } from '../../domain/models';
+import type { SpeciesProfile } from '@askkim/pedigree-host/domain/models';
 
 import type { SpeciesCagesHeaderProps } from './SpeciesCagesHeaderPluginProps';
 

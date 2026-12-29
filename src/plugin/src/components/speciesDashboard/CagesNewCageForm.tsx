@@ -12,7 +12,7 @@
 
 import type { FormEvent } from 'react';
 import { Loader2 } from 'lucide-react';
-import { HOUSING_UNIT_TYPES, type HousingUnitType } from '../../domain/models';
+import { HOUSING_UNIT_TYPES, type HousingUnitType } from '@askkim/pedigree-host/domain/models';
 
 import type { CagesNewCageFormProps } from './CagesNewCageFormPluginProps';
 

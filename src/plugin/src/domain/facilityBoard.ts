@@ -22,7 +22,7 @@ import {
   isCageOccupyingAnimal,
   normalizeCageLabelKey,
   SpeciesCagesOccupancySummary,
-} from './alerts';
+} from '@askkim/pedigree-host/domain/alerts';
 import {
   addDaysIso,
   Animal,
@@ -34,8 +34,8 @@ import {
   todayDateIso,
   YMD_DATE,
   selectOpenTasks,
-} from './models';
-export { diffCalendarDaysIso } from './models';
+} from '@askkim/pedigree-host/domain/models';
+export { diffCalendarDaysIso } from '@askkim/pedigree-host/domain/models';
 
 type MaintenanceDueState =
   | 'none'

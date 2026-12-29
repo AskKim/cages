@@ -24,10 +24,10 @@ import {
   X,
 } from 'lucide-react';
 import type { Dispatch, SetStateAction } from 'react';
-import { partitionCageAssignmentCandidates } from '../../domain/alerts';
+import { partitionCageAssignmentCandidates } from '@askkim/pedigree-host/domain/alerts';
 import { formatHousingUnitTypeLabel } from '../../domain/facilityBoard';
 import type { FacilityPenCardModel } from '../../domain/facilityBoard';
-import type { Animal, CageLocation, FeedBatch, SpeciesProfile } from '../../domain/models';
+import type { Animal, CageLocation, FeedBatch, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
 import type { useAsyncKeyedLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
 import { FacilityPenAssignment, PendingCageAssignConfirm } from './FacilityPenAssignment';
 import {

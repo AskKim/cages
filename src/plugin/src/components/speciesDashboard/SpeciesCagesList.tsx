@@ -11,7 +11,7 @@
  */
 
 import { AlertTriangle, Check, Edit3, Trash2, UserPlus } from 'lucide-react';
-import { partitionCageAssignmentCandidates } from '../../domain/alerts';
+import { partitionCageAssignmentCandidates } from '@askkim/pedigree-host/domain/alerts';
 import { CageOccupantChips } from './CageOccupantChips';
 import type { SpeciesCagesListProps } from './SpeciesCagesListPluginProps';
 

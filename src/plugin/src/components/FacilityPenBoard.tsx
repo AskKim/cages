@@ -17,7 +17,7 @@ import { Package, Plus, Printer, QrCode, X } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   evaluateCageAssignmentCapacityWarning,
-} from '../domain/alerts';
+} from '@askkim/pedigree-host/domain/alerts';
 import {
   buildCageMaintenanceTaskDraft,
   type FacilityBoardFilter,
@@ -32,10 +32,10 @@ import {
   type FeedBatch,
   type SpeciesProfile,
   todayDateIso,
-} from '../domain/models';
+} from '@askkim/pedigree-host/domain/models';
 import { useAccessibleDialog } from '@askkim/offline-pwa-engine/react/useAccessibleDialog';
 import { useAsyncKeyedLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
-import { DialogShell } from './DialogShell';
+import { DialogShell } from '@askkim/pedigree-host/components/DialogShell';
 import { FacilityPenCard } from './facility/FacilityPenCard';
 import type { PendingCageAssignConfirm } from './facility/FacilityPenAssignment';
 import type { CageEditDraft } from './facility/FacilityPenEditDraft';
