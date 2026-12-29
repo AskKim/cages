@@ -33,8 +33,8 @@ import {
   type SpeciesProfile,
   todayDateIso,
 } from '../domain/models';
-import { useAccessibleDialog } from '@utils/useAccessibleDialog';
-import { useAsyncKeyedLock } from '@utils/useAsyncSubmitLock';
+import { useAccessibleDialog } from '@askkim/offline-pwa-engine/react/useAccessibleDialog';
+import { useAsyncKeyedLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
 import { DialogShell } from './DialogShell';
 import { FacilityPenCard } from './facility/FacilityPenCard';
 import type { PendingCageAssignConfirm } from './facility/FacilityPenAssignment';

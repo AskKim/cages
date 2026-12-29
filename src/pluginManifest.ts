@@ -20,17 +20,12 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/cages',
-  version: '0.1.0-alpha.1',
+  version: '0.1.0-alpha.2',
   moduleId: 'cages',
   kind: 'panel',
   title: 'Cages & Facility Pen Board Plugin',
   defaultStatus: 'hidden',
   hostDependencies: Object.freeze([
-  "@domain/alerts",
-  "@domain/models",
-  "@utils/useAccessibleDialog",
-  "@utils/useAsyncSubmitLock",
-  "DialogShell",
   "HubCardHeader",
   "animalEditor/animalEditorClasses"
 ]),
